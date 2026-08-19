@@ -1,0 +1,2 @@
+import Link from 'next/link';
+export default function Footer(){return <footer><div className="footer-grid"><div><div className="logo footer-logo">Aadhi <em>Luminous</em></div><p>Thoughtful gifts, beautifully made.</p></div><div><b>Explore</b><Link href="/">Home</Link><Link href="/shop">Shop</Link><Link href="/about">About</Link></div><div><b>Order</b><a href="https://wa.me/94717757345" target="_blank">071 775 7345</a><span>WhatsApp ordering</span></div></div><div className="copyright">© 2026 Aadhi Luminous Gifts. All rights reserved.</div></footer>}
